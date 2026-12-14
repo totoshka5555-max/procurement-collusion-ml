@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+*.py[cod]
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.zip
+outputs/
+data/
